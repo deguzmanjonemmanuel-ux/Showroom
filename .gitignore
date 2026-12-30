@@ -1,0 +1,18 @@
+# Local Firebase keys & environment secrets
+.env
+.env.*
+!.env.example
+js/firebase-config.js
+*firebase-adminsdk*.json
+*service-account*.json
+
+# Firebase CLI & tooling
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+node_modules/
+
+# OS / editor clutter
+Thumbs.db
+.DS_Store

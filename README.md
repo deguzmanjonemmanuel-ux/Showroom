@@ -6,7 +6,7 @@
 
 ---
 
-## ✨ Features
+## Features
 
 * **Public Project Showcase:** Browse featured projects in a clean Play Store-style card grid with a detail modal for descriptions, tech stacks, source code, and live demo links.
 * **Search & Category Filtering:** Filter projects by category (`All`, `Web Apps`, `Mobile`, `Systems`, `Security`) or search across projects, tech stacks, and certificates in real time.
@@ -17,7 +17,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Frontend:** HTML5, CSS3, JavaScript (ES6)
 * **UI Framework:** Bootstrap 5 (via CDN)
@@ -27,7 +27,7 @@
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Showroom/
